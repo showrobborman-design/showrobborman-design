@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Showrob Bormon 👋
 
-<!--
-**showrobborman-design/showrobborman-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder from Bangladesh 🇧🇩 — I make practical web tools and AI products.
 
-Here are some ideas to get you started:
+## 🚀 Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [TooloraBox](https://toolorabox.website)
+Free online tools for everyone — 32+ browser-based tools including PDF Editor, Passport Photo Maker, Background Remover, CV Maker and Text to Speech. No signup needed, works right in your browser.
+
+## 🛠️ What I build
+- **Web tools & utilities** — fast, lightweight, free
+- **E-commerce** — আপনজন.কম (aponzon.com.bd), my own online store
+- **AI products** — Video Explanation Studio, SB voice assistant
+- **Site builder** — MikoBuilder (mikonewk.shop)
+
+## 📫 Reach me
+- Website: [toolorabox.website](https://toolorabox.website)
+- Store: [aponzon.com.bd](https://aponzon.com.bd)
