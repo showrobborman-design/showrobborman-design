@@ -57,10 +57,25 @@ Free online tools for everyone, right in your browser. **32+ tools, no signup, n
 
 </div>
 
+## 🆕 Latest software updates
+
+- 🎬 **Video Explanation Studio v1.0.47** (Windows) — AI video explanation & Hindi dubbing, 25 cast voices, 116 SFX, batch queue
+- 🎙️ **SB voice assistant v6** — Bengali voice-to-voice PC assistant
+- 🔐 **SB Authenticator v1.1.0** — offline TOTP Chrome extension
+- ⬇️ **SB Video Downloader v1.1.1** — Chrome extension
+
 ## 📫 Reach me
 
 - 🌐 Website: [toolorabox.website](https://toolorabox.website)
 - 🛒 Store: [aponzon.com.bd](https://aponzon.com.bd)
+- 📘 Facebook: [facebook.com/stporosh](https://www.facebook.com/stporosh)
+- 📘 Facebook: [facebook.com/showrob19](https://www.facebook.com/showrob19/)
+- 📸 Instagram: [instagram.com/showrob.official](https://www.instagram.com/showrob.official/)
+- 🎵 TikTok: [tiktok.com/@showrov.official](https://www.tiktok.com/@showrov.official)
+- 𝕏 X: [x.com/SBPOROSH](https://x.com/SBPOROSH)
+- 📝 Blog: [sbporosh.blogspot.com](https://sbporosh.blogspot.com/)
+- 📘 Facebook Page: [facebook.com/www.aponzon.com.bd](https://www.facebook.com/www.aponzon.com.bd)
+- 💬 WhatsApp: [Chat on WhatsApp](https://wa.me/8801568249097)
 
 <div align="center">
 
