@@ -59,7 +59,11 @@ Free online tools for everyone, right in your browser. **32+ tools, no signup, n
 
 ## 🆕 Latest software updates
 
-- 🎬 **Video Explanation Studio v1.0.47** (Windows) — AI video explanation & Hindi dubbing, 25 cast voices, 116 SFX, batch queue
+
+- 🎞️ **SB Cartoon Video Maker v1.0.0**
+- 🎬 **Video Explanation Studio v1.0.52** (Windows) — AI video explanation & Hindi dubbing, 25 cast voices, 116 SFX, batch queue
+- 🎮 **sbporosh.shop** — 52 games
+- 🤖 **Aponzon Page Reply Agent**
 - 🎙️ **SB voice assistant v6** — Bengali voice-to-voice PC assistant
 - 🔐 **SB Authenticator v1.1.0** — offline TOTP Chrome extension
 - ⬇️ **SB Video Downloader v1.1.1** — Chrome extension
