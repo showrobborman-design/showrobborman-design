@@ -1,18 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=180&section=header&text=Showrob%20Bormon&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20from%20Bangladesh%20🇧🇩&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=180&section=header&text=Showrob%20Bormon&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20from%20Bangladesh%20%7C%20Web%20Tools%20%7C%20AI%20%7C%20E-commerce&descAlignY=58&descSize=20" width="100%" />
 
-[![TooloraBox](https://img.shields.io/badge/🌐_TooloraBox-toolorabox.website-0ea5e9?style=for-the-badge)](https://toolorabox.website)
-[![Aponzon](https://img.shields.io/badge/🛒_আপনজন.কম-aponzon.com.bd-16a34a?style=for-the-badge)](https://aponzon.com.bd)
-[![MikoBuilder](https://img.shields.io/badge/🧩_MikoBuilder-mikonewk.shop-7c3aed?style=for-the-badge)](https://mikonewk.shop)
+[![SBPOROSH](https://img.shields.io/badge/SBPOROSH-sbporosh.blogspot.com-ff5722?style=for-the-badge)](https://sbporosh.blogspot.com)
+[![TooloraBox](https://img.shields.io/badge/TooloraBox-toolorabox.website-0ea5e9?style=for-the-badge)](https://toolorabox.website)
+[![Aponzon](https://img.shields.io/badge/Aponzon-aponzon.com.bd-16a34a?style=for-the-badge)](https://aponzon.com.bd)
+[![MikoBuilder](https://img.shields.io/badge/MikoBuilder-mikonewk.shop-7c3aed?style=for-the-badge)](https://mikonewk.shop)
 
-**I make practical web tools, e-commerce and AI products — fast, free and useful for everyone.**
+**I build practical web tools, e-commerce and AI products — fast, free and useful for everyone.**
+
+🇧🇩 Bangladesh &nbsp;•&nbsp; 🕐 Dhaka time (GMT+06:00) &nbsp;•&nbsp; 🚀 Always shipping
 
 </div>
 
 ---
 
-## 🚀 Featured project — [TooloraBox](https://toolorabox.website)
+## ✨ Latest projects
+
+| Project | What it is |
+|---|---|
+| 🌐 **[SBPOROSH](https://sbporosh.blogspot.com)** | Travel, lifestyle, photography, food and personal stories from Bangladesh — my newest home on the web |
+| 🤖 **Page Agent** | AI page agent (WebView) — an assistant that works inside web pages |
+| 🎬 **Video Explanation Studio** | Windows app for AI video explanation and dubbing, with Bangla + English voices |
+| 🎞️ **Cartoon Maker** | AI cartoon maker — turn ideas and stories into cartoon videos |
+| 🔊 **SB Voice Studio** | Bangla + English text-to-speech and voice tools |
+
+## 🚀 Featured — [TooloraBox](https://toolorabox.website)
 
 Free online tools for everyone, right in your browser. **32+ tools, no signup, no installation** — most tools run entirely on your device, so your files stay private.
 
@@ -23,20 +36,18 @@ Free online tools for everyone, right in your browser. **32+ tools, no signup, n
 | | Photo & Signature Resizer · Photo Filter | ID Card & Banner Maker |
 
 ### 🔊 Voice
-**Text to Speech** — 310 voices in Bangla, Hindi, English and more, MP3 download, multi-speaker movie-script mode.
+**Text to Speech** — 310 voices in Bangla, Hindi, English and more, MP3 download, multi-speaker movie dubbing.
 
 ### 🧮 Everyday utilities
 **GPA Calculator** and more small tools that just work.
 
 ✨ English | বাংলা toggle · 🌙 Dark mode · 📱 Mobile-friendly · ⚡ Lightweight and fast
 
----
-
 ## 🛠️ What else I build
 
 - 🛒 **E-commerce** — আপনজন.কম ([aponzon.com.bd](https://aponzon.com.bd)), my own online store
-- 🤖 **AI products** — Video Explanation Studio (Windows app for AI video explanation & dubbing), SB voice assistant
 - 🧩 **Site builder** — MikoBuilder ([mikonewk.shop](https://mikonewk.shop)) with ready themes and AI generation
+- ✍️ **Content** — [SBPOROSH](https://sbporosh.blogspot.com): travel, lifestyle, photography and food stories
 
 ## 💻 Tech I work with
 
@@ -46,43 +57,36 @@ Free online tools for everyone, right in your browser. **32+ tools, no signup, n
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
 
 ## 📊 GitHub stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=showrobborman-design&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=showrobborman-design&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+![Showrob's GitHub stats](https://github-readme-stats.vercel.app/api?username=showrobborman-design&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=showrobborman-design&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
-## 🆕 Latest software updates
-
-
-- 🎞️ **SB Cartoon Video Maker v1.0.0**
-- 🎬 **Video Explanation Studio v1.0.52** (Windows) — AI video explanation & Hindi dubbing, 25 cast voices, 116 SFX, batch queue
-- 🎮 **sbporosh.shop** — 52 games
-- 🤖 **Aponzon Page Reply Agent**
-- 🎙️ **SB voice assistant v6** — Bengali voice-to-voice PC assistant
-- 🔐 **SB Authenticator v1.1.0** — offline TOTP Chrome extension
-- ⬇️ **SB Video Downloader v1.1.1** — Chrome extension
-
-## 📫 Reach me
-
-- 🌐 Website: [toolorabox.website](https://toolorabox.website)
-- 🛒 Store: [aponzon.com.bd](https://aponzon.com.bd)
-- 📘 Facebook: [facebook.com/stporosh](https://www.facebook.com/stporosh)
-- 📘 Facebook: [facebook.com/showrob19](https://www.facebook.com/showrob19/)
-- 📸 Instagram: [instagram.com/showrob.official](https://www.instagram.com/showrob.official/)
-- 🎵 TikTok: [tiktok.com/@showrov.official](https://www.tiktok.com/@showrov.official)
-- 𝕏 X: [x.com/SBPOROSH](https://x.com/SBPOROSH)
-- 📝 Blog: [sbporosh.blogspot.com](https://sbporosh.blogspot.com/)
-- 📘 Facebook Page: [facebook.com/www.aponzon.com.bd](https://www.facebook.com/www.aponzon.com.bd)
-- 💬 WhatsApp: [Chat on WhatsApp](https://wa.me/8801568249097)
+## 🌐 Connect with me — all socials
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0ea5e9&height=100&section=footer" width="100%" />
+[![Blog](https://img.shields.io/badge/SBPOROSH_Blog-sbporosh.blogspot.com-ff5722?style=for-the-badge&logo=blogger&logoColor=white)](https://sbporosh.blogspot.com)
+[![Facebook](https://img.shields.io/badge/Facebook-showrob19-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/showrob19/)
+[![Facebook Page](https://img.shields.io/badge/Facebook_Page-stporosh-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/stporosh)
+[![Instagram](https://img.shields.io/badge/Instagram-showrob.official-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/showrob.official/)
+[![TikTok](https://img.shields.io/badge/TikTok-showrov.official-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@showrov.official)
+[![X](https://img.shields.io/badge/X-SBPOROSH-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SBPOROSH)
+[![Aponzon Facebook](https://img.shields.io/badge/Aponzon_Facebook-aponzon.com.bd-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/aponzon.com.bd)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat_with_me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801886606066)
+[![Email](https://img.shields.io/badge/Email-showrobborman%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:showrobborman@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ *Thanks for visiting — follow along for new tools, AI projects and stories from Bangladesh.*
 
 </div>
